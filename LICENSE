@@ -1,3 +1,17 @@
+⚠️ TEMPLATE: Replace all placeholders ([Your Name], [Country], etc.) 
+   before using this license for your own project.
+
+If you would like to publish code under this License wich may be uses commercially 
+ad in the following lines after "4. PROHIBITION OF COMMERCIAL USE":
+
+"4a. COMMERCIAL LICENSING EXCEPTION
+
+Notwithstanding Section 4, the copyright holder (You) 
+may grant a separate written commercial license upon request. Such license is 
+granted at the sole discretion of the copyright holder and is not covered by 
+the terms of this License. Requests can be directed to the contact information 
+below."
+
 GGPCL - Glera-General-Public-Creative-License
 Version 1.0, January 2026
 
@@ -303,7 +317,7 @@ provisions of this License shall remain in full force and effect.
 16. GOVERNING LAW
 
 This License shall be governed by and construed in accordance with the laws of 
-Austria, without regard to its conflict of law provisions.
+[Country/Jurisdiction], without regard to its conflict of law provisions.
 
 17. REVISED VERSIONS OF THIS LICENSE
 
