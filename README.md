@@ -92,4 +92,4 @@ Your software is now licensed:
 
 ---
 
-License Contact: https://legl3r.com/contact
+License Contact: https://glera-tech.com/kontakt
